@@ -1,5 +1,5 @@
 Date: 01/21/2020 - Butler
-Time: 2:45 P.M. - 
+Time: 2:45 P.M. - 3:45 P.M.
 
 Participants: All team members
 
