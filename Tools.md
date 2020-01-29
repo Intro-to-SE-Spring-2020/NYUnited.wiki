@@ -1,0 +1,3 @@
+- Djando: We are using Django as our framework for the website. 
+- React: React will be the tool to build the front-end of the website. 
+- SQLite: Will be the tool to build and store database for the website. 
