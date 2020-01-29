@@ -1,8 +1,129 @@
+**Week 1**
+
 Date: 01/21/2020 - Butler
+
 Time: 2:45 P.M. - 3:45 P.M.
 
 Participants: All team members
 
 Discussion: We practiced with the initial pull requests and set up future regular timings for when the team will meet. We discussed past coding experience and selected a language in which we would code. We were introduced to Django and React by our team leader. 
+
+***
+**Week 2**
+
+NO LAB
+
+
+***
+
+**Week 3**
+
+Date 
+
+Time: 
+
+***
+
+**Week 4**
+
+Date 
+
+Time: 
+
+***
+
+**Week 5**
+
+Date
+
+Time: 
+
+***
+
+**Week 6**
+
+Date 
+
+Time: 
+
+***
+
+**Week 7**
+
+Date
+
+Time: 
+
+***
+
+**Week 8**
+
+Date
+
+Time:
+
+***
+
+**Week 9**
+
+Date
+
+Time: 
+
+***
+
+**Week 10**
+
+Date 
+
+Time: 
+
+***
+
+**Week 11**
+
+Date 
+
+Time: 
+
+***
+
+**Week 12**
+
+Date 
+
+Time: 
+
+***
+
+**Week 13**
+
+Date 
+
+Time: 
+
+***
+
+**Week 14**
+
+Date 
+
+Time: 
+
+***
+
+**Week 15**
+
+Date 
+
+Time: 
+
+***
+
+**Week 16**
+
+Date 
+
+Time: 
 
 Will be updated as project continues.
