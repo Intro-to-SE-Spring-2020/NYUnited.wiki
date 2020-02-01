@@ -18,9 +18,11 @@ NO LAB
 
 **Week 3**
 
-Date 
+Date: 01/28/2020
 
-Time: 
+Time: 6:30 - 8:20 PM
+
+Discussion: 
 
 ***
 
