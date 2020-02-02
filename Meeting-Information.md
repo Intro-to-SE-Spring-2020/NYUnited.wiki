@@ -22,7 +22,7 @@ Date: 01/28/2020
 
 Time: 6:30 - 8:20 PM
 
-Discussion: 
+Discussion: Expanded on the user stories. Updated the ReadMe file to more correctly reflect the requirements. Expanded on the tools that would be utilized in the production of the app. Assigned learning material to various team members to get them up and ready to use the tools being utilized. 
 
 ***
 
