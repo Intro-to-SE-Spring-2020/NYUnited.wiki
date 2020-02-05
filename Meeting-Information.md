@@ -28,9 +28,11 @@ Discussion: Expanded on the user stories. Updated the ReadMe file to more correc
 
 **Week 4**
 
-Date 
+Date: 02/04/2020
 
-Time: 
+Time: 6:30 - 8:00 PM
+
+Discussion: Finished Sprint 1. Outlined Sprint 2. Created API/ framework ans assigned sequence diagrams. Created database for accounts. Set up the necessary platforms for functioning. 
 
 ***
 
