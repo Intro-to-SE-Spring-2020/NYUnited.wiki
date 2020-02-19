@@ -38,17 +38,22 @@ Discussion: Finished Sprint 1. Outlined Sprint 2. Created API/ framework ans ass
 
 **Week 5**
 
-Date
+Date: 02/11/2020
 
-Time: 
+Time: 6:30 - 8:20 PM
+ 
+Discussion: Every team member has finished setting up platforms for coding, and familiarized themselves with tools being utilized for the coding. The team leader is making progress on the database and other team members were assigned with selecting and drawing up the sequence diagrams required for the Sprint. 
+ 
 
 ***
 
 **Week 6**
 
-Date 
+Date: 02/18/2020
 
-Time: 
+Time: 6:30 - 8:20 PM
+
+Discussion: Abdul will not be leading be attending the meeting and will be working on the backend requirements. Initial sequence diagrams were drawn up by the assigned team members and presented to the other members. The diagrams will be polished up and submitted. Developments has been made on core feature, while the other feature remained in initial stages. 
 
 ***
 
