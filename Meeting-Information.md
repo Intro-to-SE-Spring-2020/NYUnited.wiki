@@ -59,10 +59,11 @@ Discussion: Abdul will not be leading be attending the meeting and will be worki
 
 **Week 7**
 
-Date:
+Date: 2/25/2020
 
-Time: 
+Time: 6:30-8:20 PM
 
+We discussed databases and ways to improve it. We had the working website up and running and we also consulted making some modifications on the website adding new features as well. 
 ***
 
 **Week 8**
@@ -71,7 +72,8 @@ Date: 3/3/2020
 
 Time: 6:30-8:20 PM
 
-We talked about the milestone for sprint 4. We discussed about working on more user stories for sprint 4. 
+We talked about the milestone for sprint 4. We discussed working on more user stories for sprint 4. We discussed the continuous Integration feature and how our website can be optimized more efficiently. Some adjustments were made in primary Github for file locations.
+
 
 
 
