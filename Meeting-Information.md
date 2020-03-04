@@ -59,7 +59,7 @@ Discussion: Abdul will not be leading be attending the meeting and will be worki
 
 **Week 7**
 
-Date
+Date:
 
 Time: 
 
@@ -67,9 +67,13 @@ Time:
 
 **Week 8**
 
-Date
+Date: 3/3/2020
 
-Time:
+Time: 6:30-8:20 PM
+
+We talked about the milestone for sprint 4. We discussed about working on more user stories for sprint 4. 
+
+
 
 ***
 
