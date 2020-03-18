@@ -8,6 +8,6 @@ Class Diagrams and sequence diagrams for user registration and commenting were d
 ***
 
 # Sprint 3
-The second core feature will be finished up while development and implementation on the remaining features will be begin. The code will be polished up and any inconsistencies will be resolved. Test cases for the feature might be drawn up based on time allocated. Other additional quality of life improvements and aspects may be added based on the time remaining after the implementation of requirements. 
+The second core feature will be finished up while development and implementation on the remaining features will begin. The code will be polished up and any inconsistencies will be resolved. Test cases for the feature might be drawn up based on time allocated. Other additional quality of life improvements and aspects may be added based on the time remaining after the implementation of requirements. 
 ***
 
