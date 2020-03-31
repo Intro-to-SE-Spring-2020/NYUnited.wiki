@@ -93,9 +93,9 @@ SPRING BREAK: NO LAB
 
 **Week 11**
 
-Date 
+Date 3/24/2020
 
-Time: 
+We discussed about which user stories we should be working for sprint 4. We talked about the additional feature with risk and priority and story points for user stories. We discussed the Software Test Plan and how to proceed.
 
 ***
 
