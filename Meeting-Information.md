@@ -81,17 +81,13 @@ We talked about the milestone for sprint 4. We discussed working on more user st
 
 **Week 9**
 
-Date
-
-Time: 
+SPRING BREAK: NO LAB
 
 ***
 
 **Week 10**
 
-Date 
-
-Time: 
+SPRING BREAK: NO LAB
 
 ***
 
