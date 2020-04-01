@@ -103,7 +103,10 @@ We discussed which user stories we should be working for sprint 4. We talked abo
 **Week 12**
 Date 3/31/2020
 Time: 6:30-8:20 (group me)
+
 We discussed about writing the test cases and planning and design for sprint 3. We prepared the test documents and discussed how we are going to proceed.
+
+***
 
 Date 
 
