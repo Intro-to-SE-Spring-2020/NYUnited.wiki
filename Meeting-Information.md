@@ -115,15 +115,17 @@ Date 4/7/2020
 
 Time: 6:30-8:20 (group me)
 
-We discussed delivering the sprint 4 and worked on the main features to make our project complete. We discussed mainly on code and some of the front end features to make our website look nicer.  
+We discussed delivering the sprint 4 and worked on the main features to make our project complete. We discussed mainly on code and some of the frontend features to make our website look nicer.  
 
 ***
 
 **Week 13**
 
-Date 
+Date 4/15/2020
 
-Time: 
+Time: 6:30-8:20 (group me)
+
+We continued to work on delivering our project.
 
 ***
 
