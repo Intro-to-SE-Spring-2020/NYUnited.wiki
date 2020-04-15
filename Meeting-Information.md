@@ -107,13 +107,15 @@ Date 3/31/2020
 
 Time: 6:30-8:20 (group me)
 
-We discussed about writing the test cases and planning and design for sprint 3. We prepared the test documents and discussed how we are going to proceed.
+We discussed writing the test cases and planning and design for sprint 3. We prepared the test documents and discussed how we are going to proceed.
 
 ***
 
-Date 
+Date 4/7/2020
 
-Time: 
+Time: 6:30-8:20 (group me)
+
+We discussed delivering the sprint 4 and worked on the main features to make our project complete. We discussed mainly on code and some of the front end features to make our website look nicer.  
 
 ***
 
